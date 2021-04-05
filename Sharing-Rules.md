@@ -1,5 +1,5 @@
-# Export
-Once created, DataSpec rules can be shared around between teams and projects via the JSON file format.
+# Exporting Rules
+Once created, DataSpec rules can be shared around between teams and projects via the **.json** file format.
 
 To export a rule/rules, select the Export Rule tool from the Transfer Rules button in the Regular ribbon.
 
