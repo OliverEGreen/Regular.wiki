@@ -1,4 +1,4 @@
-- [[Welcome]]
+- [[Welcome]](https://github.com/OliverEGreen/Regular/wiki)
 - [[DataSpec]]
   - [[Installation]]  
   - [[Getting Started]]
