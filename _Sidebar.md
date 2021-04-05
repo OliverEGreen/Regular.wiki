@@ -1,0 +1,6 @@
+- [[Welcome]]
+- [[DataSpec]]
+  - [[Installation]]  
+  - [[Getting Started]]
+  - [[Examples]]
+- [[DataPalette]]
