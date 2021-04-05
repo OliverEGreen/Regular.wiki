@@ -4,3 +4,4 @@
   - [Getting Started](https://github.com/OliverEGreen/Regular/wiki/DataSpec-Getting-Started)
   - [Examples](https://github.com/OliverEGreen/Regular/wiki/DataSpec-Examples)
   - [Dependencies](https://github.com/OliverEGreen/Regular/wiki/DataSpec-Dependencies)
+  - [Sharing Rules](https://github.com/OliverEGreen/Regular/wiki/DataSpec-Sharing-Rules)
