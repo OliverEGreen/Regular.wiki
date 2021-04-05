@@ -1,6 +1,6 @@
 - [Welcome](https://github.com/OliverEGreen/Regular/wiki)
-- [DataSpec]
-  - [Installation]  
-  - [Getting Started]
-  - [Examples]
-- [DataPalette]
+- [DataSpec]()
+  - [Installation]()  
+  - [Getting Started]()
+  - [Examples]()
+- [DataPalette]()
