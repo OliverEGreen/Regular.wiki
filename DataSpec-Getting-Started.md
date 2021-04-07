@@ -1,18 +1,31 @@
 ## Creating A Rule
 
-1. To get started, click on the DataSpec Rule Manager button in the Regular ribbon tab. This will launch the Rule Manager window. All of your DataSpec rules live in the Revit document, and the Rule Manager is where you can create new rules, or view / edit / delete any existing rules.
-2. To create a new rule, click on the '+' New Rule button.
-3. Name your rule (something self-describing like 'door codes' will work best).
-4. Each rule is designed to target a specific parameter for one or more Revit categories, such as walls or floors. To target categories, press the 'Show Categories' button. This will expand a side panel allowing users to multi-select as many categories as they want to target.
-5. The next step is to specify the parameter value whose values are being validated against your new rule. The Target Parameter drop-down will only display parameters which all selected categories have in common. If there are no common parameters, it will tell you so.
-6. The Match Type dropdown lets you specify whether your rule is intended to validate just the start or end of a parameter value, or whether it must be applied to the entire value (this is the default approach). 
-7. Data format rules are built up piecemeal, as a sequence of rule parts. You can begin building a rule by selecting a rule part type from the dropdown and pressing the + button. Rule parts will appear in the lower half of the dialog, and can be added, reordered and deleted using the buttons provided.
-8. To help you define the right data standards, DataSpec will auto-generate random values that are compliant with the rule you're specifying. These will update as the rule changes. Click the refresh button to generate new compliant examples as a logic check.
+To get started, click on the DataSpec Rule Manager button in the Regular ribbon tab -> ![RegularIcons_RuleManager](https://user-images.githubusercontent.com/29973601/113906011-af4ac400-97cb-11eb-8356-063e2033d8ca.png)    
+All of your DataSpec rules live in the Revit document, and the Rule Manager is where you can create new rules, or view / edit / delete any existing rules.
+
+1. To create a new rule, click on the **New Rule** button. The Rule Editor window should appear.
+2. Name your rule (something self-describing like 'Door Codes' will work best).
+3. Each rule is designed to target a specific parameter for one (or more) Revit categories, such as walls or floors. To target categories, press the **Show Categories** button. This will expand a side panel allowing users to select as many categories as they want to target.
+4. The next step is to specify the parameter value whose values are being validated against your new rule. The **Tracking Parameter** drop-down will only display parameters which all selected categories have in common. If there are no common parameters, it will tell you so.
+5. The **Match Type** dropdown lets you specify whether your rule is intended to validate just the start or end of a parameter value, or whether it must be applied to the entire value (which is the default approach). 
+6. Data format rules are built up piecemeal, as a sequence of rule parts. You can begin building a rule by selecting a rule part type from the dropdown and pressing the + button. Rule parts will appear in the lower half of the dialog, and can be added, reordered and deleted using the buttons provided.
+7. To help you define the right data standards, DataSpec will auto-generate random values that are compliant with the rule you're specifying. These will update as the rule changes. Click the refresh button to generate new compliant examples as a logic check.
+
+The Rule Editor now looks like so:
+
+![RuleEditorExampleSimple](https://user-images.githubusercontent.com/29973601/113906656-61828b80-97cc-11eb-9f7e-7f1e5ba9c496.jpg)
+
+By pressing the **OK** button, the Rule Editor window closes and the rule is now displayed in the Rule Manager dialog.
+
+![RuleManagerWithRule](https://user-images.githubusercontent.com/29973601/113907288-10bf6280-97cd-11eb-89f0-6310eb679400.JPG)
 
 ## Validating Data
 
-- Once a rule has been defined, users can select the rule by clicking on it and pressing the 'Execute' button. 
-- Executing a rule will expand a resizable side panel and begin creating a validation report. The UI will be frozen as this report is created.
+- Once a rule has been defined, users can select the rule by clicking on it and pressing the **Execute** button. 
+- Executing a rule will expand a resizable side panel and begin creating a validation report. The UI will be frozen as this report is created. Executing our example rule displays the following report:
+
+![RuleManagerValidityReport](https://user-images.githubusercontent.com/29973601/113907502-58de8500-97cd-11eb-9627-983b897aa299.JPG)
+
 - Once the report has run, DataSpec will report what percentage of data was valid against your chosen rule.
 - Data can be sorted by clicking any of the column headers.
 - Where data has been found to be invalid against the rule, a randomised value has been generated in compliance with the rule's format standards.
