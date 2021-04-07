@@ -1,6 +1,6 @@
 ## Creating A Rule
 
-1. To get started, click on the DataSpec Rule Manager button in the Regular ribbon tab. This will launch the Rule Manager window.
+1. To get started, click on the DataSpec Rule Manager button in the Regular ribbon tab. This will launch the Rule Manager window. All of your DataSpec rules live in the Revit document, and the Rule Manager is where you can create new rules, or view / edit / delete any existing rules.
 2. To create a new rule, click on the '+' New Rule button.
 3. Name your rule (something self-describing like 'door codes' will work best).
 4. Each rule is designed to target a specific parameter for one or more Revit categories, such as walls or floors. To target categories, press the 'Show Categories' button. This will expand a side panel allowing users to multi-select as many categories as they want to target.
