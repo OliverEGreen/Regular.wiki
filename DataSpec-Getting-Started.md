@@ -1,14 +1,16 @@
 ## Creating A Rule
 
 To get started, click on the DataSpec Rule Manager button in the Regular ribbon tab -> ![RegularIcons_RuleManager](https://user-images.githubusercontent.com/29973601/113906011-af4ac400-97cb-11eb-8356-063e2033d8ca.png)    
-All of your DataSpec rules live in the Revit document, and the Rule Manager is where you can create new rules, or view / edit / delete any existing rules.
+All of your DataSpec rules live in the Revit document, and the Rule Manager is where you can create new rules, or view / edit / delete any existing rules. In a Revit document with no pre-existing rules, the Rule Manager window will look empty, like so:
+
+![RuleManagerNew](https://user-images.githubusercontent.com/29973601/113907811-b541a480-97cd-11eb-86d7-05ac2a09657b.jpg)
 
 1. To create a new rule, click on the **New Rule** button. The Rule Editor window should appear.
 2. Name your rule (something self-describing like 'Door Codes' will work best).
 3. Each rule is designed to target a specific parameter for one (or more) Revit categories, such as walls or floors. To target categories, press the **Show Categories** button. This will expand a side panel allowing users to select as many categories as they want to target.
 4. The next step is to specify the parameter value whose values are being validated against your new rule. The **Tracking Parameter** drop-down will only display parameters which all selected categories have in common. If there are no common parameters, it will tell you so.
 5. The **Match Type** dropdown lets you specify whether your rule is intended to validate just the start or end of a parameter value, or whether it must be applied to the entire value (which is the default approach). 
-6. Data format rules are built up piecemeal, as a sequence of rule parts. You can begin building a rule by selecting a rule part type from the dropdown and pressing the + button. Rule parts will appear in the lower half of the dialog, and can be added, reordered and deleted using the buttons provided.
+6. Data format rules are built up piecemeal, as a sequence of rule parts. You can begin building a rule by selecting a rule part type from the dropdown and pressing the **+** button. Rule parts will appear in the lower half of the dialog, and can be added, reordered and deleted using the buttons provided. In our example, all door codes must be a simple 3-digit number.
 7. To help you define the right data standards, DataSpec will auto-generate random values that are compliant with the rule you're specifying. These will update as the rule changes. Click the refresh button to generate new compliant examples as a logic check.
 
 The Rule Editor now looks like so:
