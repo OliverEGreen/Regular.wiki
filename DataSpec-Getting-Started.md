@@ -1,4 +1,4 @@
-## Creating A Rule
+# Creating A Rule
 
 To get started, click on the DataSpec Rule Manager button in the Regular ribbon tab -> ![RegularIcons_RuleManager](https://user-images.githubusercontent.com/29973601/113906011-af4ac400-97cb-11eb-8356-063e2033d8ca.png)    
 All of your DataSpec rules live in the Revit document, and the Rule Manager is where you can view, create, edit or delete any existing rules. In a Revit document with no pre-existing rules, the Rule Manager window will look empty, like so:
@@ -11,7 +11,7 @@ All of your DataSpec rules live in the Revit document, and the Rule Manager is w
 - See examples of how rules are built up piece-by-piece in our [Examples section.](https://github.com/OliverEGreen/Regular/wiki/DataSpec-Examples)
   
 &nbsp;
-## Managing Rules
+# Managing Rules
 - Once defined, rules are saved into the Revit model, and can be easily accessed and edited at any time. To edit a rule, open the Rule Manager dialog:
 
 <p align="center">
@@ -24,7 +24,7 @@ All of your DataSpec rules live in the Revit document, and the Rule Manager is w
 - Rules can be exported to or imported from .JSON files using the 'Transfer Rules' button.
 
 &nbsp;
-## Validating Data
+# Validating Data
 
 - Once a rule has been defined, users can select the rule by clicking on it and pressing the **Execute** button. 
 - Executing a rule will expand a resizable side panel and begin creating a validation report. The UI will be frozen as this report is created. Executing our example rule displays the following report:
@@ -41,7 +41,7 @@ All of your DataSpec rules live in the Revit document, and the Rule Manager is w
 **NOTE: For ease of use, any of the target parameter values can be edited and revalidated directly in the UI, by clicking and re-typing a new value in the cell.**
 
 &nbsp;
-## Rule Parts
+# Rule Parts
 DataSpec rules are defined using a series of 'rule parts', which are arranged in a specific sequence by the user. Let's examine each of these rule parts in detail:
 
 **Any Alphanumeric (A-Z, 0-9)** will allow any letter or number in a code. Case specificity can be toggled between only uppercase, lowercase or any case by clicking on the A-Z button in the rule part body.  
