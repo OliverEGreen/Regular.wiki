@@ -80,3 +80,39 @@ To execute the rule, simply select it and click the **Execute** button. The Rule
 Finally, to export this validation report for use in other software, click the **Export** button. This will create a **.csv** file with the report's contents.
 </details>
 
+## Advanced Examples
+
+<details>
+  <summary>BS EN 19650 Sheet Numbering (International BIM Standard)</summary>  
+
+### BS EN ISO 19650 Sheet Numbering
+ISO 19650 is a recognised international standard for information management, with BS EN ISO 19650 being its national interpretation used within the UK. Among its many features, it contains guidance on a commonly-used drawing numbering standards, which we will try and recreate in this example. This guidance assumes you are now familiar with DataSpec, so will exclude some of the more obvious UI prompts.
+
+- We'll create a new rule from the Rule Manager and name it something descriptive, such as 'BS EN ISO 19650'.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/29973601/114705453-a99b3400-9d1f-11eb-80d1-6181b9095b8b.png" width="730">
+</p>
+
+- This rule applies to all elements of the 'Sheets' category in Revit, and tracks their **Sheet Number** parameter.
+- The first part of the standard always relates to the 'Project Number'. To be as flexible as possible, we will accept between 3 and 5 alphanumeric characters here. Add the **Any Alphanumeric** rule part in 5 times, and set 2 of these to be 'Optional'. We still want to ensure any letters are upper case only, so we can leave the case-sensitivity to its default value of 'UPPER CASE'.
+- Each separate part of the standard is hyphen separated, so be sure to add in the ready-made **'Hyphen'** rule part between others.
+- Next comes the 'Originator' which is a short code for the company producing this information. Our hypothetical company is called 'ACME', so add a **Custom Text** rule part with its value set to 'ACME'.
+- Following this, comes the 'Volume' value, previously known as 'Zone'. This is always two alphanumeric characters. In our case, this can take multiple values for the multiple volumes in our scheme, such as Building 1 (B1), Building 2 (B2) etc. 'XX' and 'ZZ' are also specified to mean 'No Volume' or 'All Volumes' respectively. We can create an **Option Set** and add all of these possible values.
+- The next part of the code concerns codes for the 'Level' the information is assigned to. We've added in another **Option Set** with some values used in our scheme: 'B1', '00', '01' up to 'RF'.
+- For the 'Type' value, the standard sets out several hard-coded values, such as 'DR' for drawing'. We've just copied these into another **Option Set**, since any of these values could technically be considered valid.
+- The standard now comes to 'Role', which is another set of hard-coded values. In our case, our company is only acting as Architect on the job, so the 'A' value is required here. We can add in a **Custom Text** rule part and hard-code this to 'A'.
+- The last mandatory part of this code is normally a consecutive 5-digit number. This is achieved by adding the 'Any Number' rule part 5 times.
+- Finally, the code specified an optional 'Suitability Code', which is a set of hard-coded values which may or may not appear as part of the sheet number. We've used an **Option Set** here, with the 'Optional' checkbox checked, meaning the sheet number is valid regardless of whether these values appear or not. Note that since the standard is hyphen-separated, we've prefixed each option in this option set with a hyphen. This looks like: 
+
+<p align="center">  
+  <img src="https://user-images.githubusercontent.com/29973601/114705451-a9029d80-9d1f-11eb-8b38-a41f1a766cbf.png" width="535">
+</p>
+  
+The code specification is now complete and our sheet numbers may now be tested against BS EN ISO 19650.
+ 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/29973601/114705454-aa33ca80-9d1f-11eb-89ea-e7426a36f844.png" width="1154">
+</p>
+
+</details>
