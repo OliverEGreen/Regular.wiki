@@ -9,7 +9,10 @@ Learn how to use DataSpec by following our step-by-step examples.
 Let's walk through a basic example: creating a rule to ensure consistent door numbers. In Revit, this often means targeting the 'Mark' parameter for all elements of the 'Door' category. Our theoretical company states that all door codes must either begin with **'ID'** for internal doors, or **'ED'** for external doors. This is followed by a **full-stop**, and then **3 numbers**, for instance `'ID.001'` or `'ED.101'`.
 
 - To create a rule, first launch the Rule Manager and click on the **New Rule** button. This will launch the Rule Editor window.
-<img src="https://user-images.githubusercontent.com/29973601/114691151-443f4700-9d0f-11eb-8776-9c8bf5329338.png" width="725">
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/29973601/114691151-443f4700-9d0f-11eb-8776-9c8bf5329338.png" width="725">
+</p>
 
 - Create a descriptive name for your rule, by entering a value in the textbox **(1)**.
 - You need to select which category (or categories) of elements this rule should be applied to. In our case, door codes only need to apply to doors. Click the **Show Categories** button **(2)**
@@ -19,7 +22,9 @@ Let's walk through a basic example: creating a rule to ensure consistent door nu
 - We now need to start defining what format the data needs to take. The first part of our door code needs to be *either* 'ID' or 'ED'. We can define an **Option Set** containing these two values, by selecting **Option Set** from the rule-part dropdown **(6)** and adding it to the rule with the **+** button **(7)**.
 - The Option Set has now been added to our rule, but it needs some values. Click the **Edit** button inside the rule part body **(8)**.
 
-<img src="https://user-images.githubusercontent.com/29973601/114691262-63d66f80-9d0f-11eb-9113-de26e4244401.png" width="523">
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/29973601/114691262-63d66f80-9d0f-11eb-9113-de26e4244401.png" width="523">
+</p>
 
 - This launches the Option Set Editor. Add new options by typing values in new rows of the editor. In this instance, type **'ID'** on a single line, and **'ED'** on another line. You can now close the Option Set Editor, and the rule-part will have updated to show your newly-added options. We can also set whether a rule part is case-sensitive, or might appear optionally inside the rule part body.
 - The next part of our code requires a full stop character. This is pre-built into DataSpec, so simply select **Full Stop** from the rule part dropdown **(6)** and press the **+** button.
@@ -32,7 +37,9 @@ Let's walk through a basic example: creating a rule to ensure consistent door nu
 That's it! The rule now meets our company standards. We can execute the rule from the Rule Manager to validate all our doors numbers.
 To execute the rule, simply select it and click the **Execute* button. The Rule Manager will expand to create a new report.
 
-<img src="https://user-images.githubusercontent.com/29973601/114692978-0ba06d00-9d11-11eb-981a-55857e6fbdd6.png" width="943">
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/29973601/114692978-0ba06d00-9d11-11eb-981a-55857e6fbdd6.png" width="943">
+</p>
 
 Finally, to export this validation report for use in other software, click the **Export** button. This will create a **.csv** file with the report's contents.
 </details>
