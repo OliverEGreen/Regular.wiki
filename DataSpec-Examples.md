@@ -1,8 +1,35 @@
+Learn how to use DataSpec by following our step-by-step examples.
+
+## Basic Examples
+
+<details>
+  <summary>Simple Door Codes</summary>  
+  
+  ### Simple Door Codes
 Let's walk through a basic example: creating a rule to ensure consistent door numbers. In Revit, this often means targeting the 'Mark' parameter for all elements of the 'Door' category. Our theoretical company states that all door codes must either begin with **'ID'** for internal doors, or **'ED'** for external doors. This is followed by a **full-stop**, and then **3 numbers**, for instance `'ID.001'` or `'ED.101'`.
 
-- In our case, we're only accepting values which are a full match for our door numbering standard, so Match Type is set to 'Full'
-- We can start with defining an Option Set, to allow for both 'ID' and 'ED'.
-- We then add the Full Stop rule part.
-- Following this, we add in the 'Any Number' rule part 3 times. 
+- To create a rule, first launch the Rule Manager and click on the **New Rule** button. This will launch the Rule Editor window.
+
+![SimpleExample-DoorCodes-01](https://user-images.githubusercontent.com/29973601/114691151-443f4700-9d0f-11eb-8776-9c8bf5329338.png)
+
+- Create a descriptive name for your rule, by entering a value in the textbox **(1)**.
+- You need to select which category (or categories) of elements this rule should be applied to. In our case, door codes only need to apply to doors. Click the **Show Categories** button **(2)**
+- The categories panel should now be expanded. Select the 'Doors' category **(3)**
+- You can now specify which parameter needs to be validated by this rule. For this example, select the 'Mark' parameter from the tracking parameter dropdown **(4)**
+- In our case, we're only accepting values which are a perfect match for our door numbering standard, so set Match Type to 'Exact Match' **(5)**
+- We now need to start defining what format the data needs to take. The first part of our door code needs to be *either* 'ID' or 'ED'. We can define an **Option Set** containing these two values, by selecting **Option Set** from the rule-part dropdown **(6)** and adding it to the rule with the **+** button **(7)**.
+- The Option Set has now been added to our rule, but it needs some values. Click the **Edit** button inside the rule part body **(8)**.
+
+<img src="https://user-images.githubusercontent.com/29973601/114691262-63d66f80-9d0f-11eb-9113-de26e4244401.png" width="200">
+
+- This launches the Option Set Editor. Add new options by typing values in new rows of the editor. In this instance, type **'ID'** on a single line, and **'ED'** on another line. You can now close the Option Set Editor, and the rule-part will have updated to show your newly-added options. We can also set whether a rule part is case-sensitive, or might appear optionally inside the rule part body.
+- The next part of our code requires a full stop character. This is pre-built into DataSpec, so simply select **Full Stop** from the rule part dropdown **(6)** and press the **+** button.
+- The final part of our code will be any 3 digits. We'll need add in the 'Any Number' rule part 3 times to complete the rule specification.
+- Finally, to check whether your rule is specified correctly, click the 'Refresh Example' button **(9)** a few times to generate values that are compliant with the rule you've built.
+- If you need to reorder rule parts, you can select them and use the arrow buttons **(10)**. If you want to delete a rule part, simply click the **X** button in the rule part body.
+- Once you're done, click **OK** to close the Rule Editor. This rule is now saved as part of your Revit model.
 
 That's it! The rule now meets our company standards. We can execute the rule from the Rule Manager to validate all our doors numbers
+</details>
+
+
