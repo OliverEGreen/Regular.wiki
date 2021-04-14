@@ -115,4 +115,5 @@ The code specification is now complete and our sheet numbers may now be tested a
   <img src="https://user-images.githubusercontent.com/29973601/114714518-1a474e00-9d2a-11eb-9ceb-789c09b50742.jpg" width="1154">
 </p>
 
+Finally, to export this validation report for use in other software, click the **Export** button. This will create a **.csv** file with the report's contents.
 </details>
