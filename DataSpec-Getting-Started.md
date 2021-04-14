@@ -3,34 +3,44 @@
 To get started, click on the DataSpec Rule Manager button in the Regular ribbon tab -> ![RegularIcons_RuleManager](https://user-images.githubusercontent.com/29973601/113906011-af4ac400-97cb-11eb-8356-063e2033d8ca.png)    
 All of your DataSpec rules live in the Revit document, and the Rule Manager is where you can view, create, edit or delete any existing rules. In a Revit document with no pre-existing rules, the Rule Manager window will look empty, like so:
 
-![RuleManagerNew](https://user-images.githubusercontent.com/29973601/113907811-b541a480-97cd-11eb-86d7-05ac2a09657b.jpg)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/29973601/113907811-b541a480-97cd-11eb-86d7-05ac2a09657b.jpg" width=382>
+</p>
 
 - To create a new rule, click on the **New Rule** button. The Rule Editor window should appear.
 - See examples of how rules are built up piece-by-piece in our [Examples section.](https://github.com/OliverEGreen/Regular/wiki/DataSpec-Examples)
-
-Once a rule has been specified, it lives within the Revit document. Even if a user doesn't have Regular installed, the rule information will still be in the document (they just won't be able to access it!). Once you've created a rule, it will appear in the Rule Manager like so:
-
-![RuleManagerWithRule](https://user-images.githubusercontent.com/29973601/113907288-10bf6280-97cd-11eb-89f0-6310eb679400.JPG)
-
+  
+&nbsp;
 ## Managing Rules
-- Once defined, rules are saved into the Revit model, and can be easily accessed and edited at any time. To edit a rule, open the Rule Manager dialog and click the blue pencil icon next to a rule.
-- To delete a rule, simply click the red 'x' button next to that rule.
+- Once defined, rules are saved into the Revit model, and can be easily accessed and edited at any time. To edit a rule, open the Rule Manager dialog:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/29973601/113907288-10bf6280-97cd-11eb-89f0-6310eb679400.JPG" width=376>
+</p>
+
+- Click the pencil icon next to a rule to edit it.
+- Click the 'X' button next to a rule to delete it. Note: Deleted rules cannot be recovered!
 - To duplicate a rule, as a convenient basis for creating a new rule, select a rule and click on the 'Duplicate Rule' button. The editor window will then appear. 
 - Rules can be exported to or imported from .JSON files using the 'Transfer Rules' button.
 
+&nbsp;
 ## Validating Data
 
 - Once a rule has been defined, users can select the rule by clicking on it and pressing the **Execute** button. 
 - Executing a rule will expand a resizable side panel and begin creating a validation report. The UI will be frozen as this report is created. Executing our example rule displays the following report:
 
-![RuleManagerValidityReport](https://user-images.githubusercontent.com/29973601/113907502-58de8500-97cd-11eb-9627-983b897aa299.JPG)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/29973601/113907502-58de8500-97cd-11eb-9627-983b897aa299.JPG" width=917>
+</p>
 
 - Once the report has run, DataSpec will report what percentage of data was valid against your chosen rule.
 - Data can be sorted by clicking any of the column headers.
 - Where data has been found to be invalid against the rule, a randomised value has been generated in compliance with the rule's format standards.
-- For ease of use, any of the target parameter values can be edited and revalidated directly in the UI, by clicking and re-typing a new value in the cell.
 - Validation reports can be easily exported to .CSV format for review in other software.
 
+**NOTE: For ease of use, any of the target parameter values can be edited and revalidated directly in the UI, by clicking and re-typing a new value in the cell.**
+
+&nbsp;
 ## Rule Parts
 DataSpec rules are defined using a series of 'rule parts', which are arranged in a specific sequence by the user. Let's examine each of these rule parts in detail:
 
