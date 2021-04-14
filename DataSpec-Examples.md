@@ -1,7 +1,7 @@
 Learn how to use DataSpec by following our step-by-step examples.  
 *Click on an arrow to expand each example*
 
-## Basic Examples
+# Basic Examples
 
 <details>
   <summary>Simple Door Codes (e.g. ID.101)</summary>  
@@ -80,7 +80,7 @@ To execute the rule, simply select it and click the **Execute** button. The Rule
 Finally, to export this validation report for use in other software, click the **Export** button. This will create a **.csv** file with the report's contents.
 </details>
 
-## Advanced Examples
+# Advanced Examples
 
 <details>
   <summary>BS EN 19650 Sheet Numbering (International BIM Standard)</summary>  
