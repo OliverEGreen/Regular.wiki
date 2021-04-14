@@ -86,7 +86,7 @@ Finally, to export this validation report for use in other software, click the *
   <summary>Example 3: BS EN 19650 Sheet Numbering (International BIM Standard)</summary>  
 
 ### BS EN ISO 19650 Sheet Numbering
-ISO 19650 is a recognised international standard for information management, with BS EN ISO 19650 being its national interpretation used within the UK. Among its many features, it contains guidance on a commonly-used drawing numbering standards, which we will try and recreate in this example. This guidance assumes you are now familiar with DataSpec, so will exclude some of the more obvious UI prompts.
+ISO 19650 is a recognised international standard for information management, with BS EN ISO 19650 being its national interpretation used within the UK. Among its many features, it contains guidance on a commonly-used drawing numbering standard, which we will try and recreate in this example. This guidance assumes you are now familiar with DataSpec, so will exclude some of the more obvious UI prompts.
 
 - We'll create a new rule from the Rule Manager and name it something descriptive, such as 'BS EN ISO 19650'.
 
