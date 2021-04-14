@@ -12,7 +12,7 @@ Let's walk through a basic example: creating a rule to ensure consistent door nu
 - To create a rule, first launch the Rule Manager and click on the **New Rule** button. This will launch the Rule Editor window.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/29973601/114691151-443f4700-9d0f-11eb-8776-9c8bf5329338.png" width="725">
+  <img src="https://user-images.githubusercontent.com/29973601/114712908-845ef380-9d28-11eb-9d1f-33f867caa678.jpg" width="721">
 </p>
 
 - Create a descriptive name for your rule, by entering a value in the textbox **(1)**.
@@ -24,7 +24,7 @@ Let's walk through a basic example: creating a rule to ensure consistent door nu
 - The Option Set has now been added to our rule, but it needs some values. Click the **Edit** button inside the rule part body **(8)**.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/29973601/114691262-63d66f80-9d0f-11eb-9113-de26e4244401.png" width="523">
+  <img src="https://user-images.githubusercontent.com/29973601/114715636-313a7000-9d2b-11eb-8a3b-25006185bc4f.jpg" width="526">
 </p>
 
 - This launches the Option Set Editor. Add new options by typing values in new rows of the editor. In this instance, type **'ID'** on a single line, and **'ED'** on another line. You can now close the Option Set Editor, and the rule-part will have updated to show your newly-added options. We can also set whether a rule part is case-sensitive, or might appear optionally inside the rule part body.
@@ -39,7 +39,7 @@ That's it! The rule now meets our company standards. We can execute the rule fro
 To execute the rule, simply select it and click the **Execute** button. The Rule Manager will expand to create a new report.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/29973601/114692978-0ba06d00-9d11-11eb-981a-55857e6fbdd6.png" width="943">
+  <img src="https://user-images.githubusercontent.com/29973601/114715635-30a1d980-9d2b-11eb-8b0b-fb4b03d4a367.jpg" width="903">
 </p>
 
 Finally, to export this validation report for use in other software, click the **Export** button. This will create a **.csv** file with the report's contents.
@@ -54,7 +54,7 @@ According to UK construction codes (Approved Document E), certain dividing eleme
 - To create a rule, first launch the Rule Manager and click on the **New Rule** button. This will launch the Rule Editor window.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/29973601/114696313-6c7d7480-9d14-11eb-8303-fa37905ebd7b.png" width="727">
+  <img src="https://user-images.githubusercontent.com/29973601/114715371-eb7da780-9d2a-11eb-870a-9a0bc620bcae.jpg" width="721">
 </p>
 
 - Create a descriptive name for your rule, by entering a value in the textbox **(1)**. Ours is called 'Sound Insulation'.
@@ -74,7 +74,7 @@ The rule is now specified! We can execute the rule from the Rule Manager to vali
 To execute the rule, simply select it and click the **Execute** button. The Rule Manager will expand to create a new report.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/29973601/114698061-8fa92380-9d16-11eb-8f6d-3008763bcf9f.png" width="943">
+  <img src="https://user-images.githubusercontent.com/29973601/114715481-04865880-9d2b-11eb-8130-5ef1d1bbc802.jpg" width="977">
 </p>
 
 Finally, to export this validation report for use in other software, click the **Export** button. This will create a **.csv** file with the report's contents.
@@ -91,7 +91,7 @@ ISO 19650 is a recognised international standard for information management, wit
 - We'll create a new rule from the Rule Manager and name it something descriptive, such as 'BS EN ISO 19650'.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/29973601/114705453-a99b3400-9d1f-11eb-80d1-6181b9095b8b.png" width="730">
+  <img src="https://user-images.githubusercontent.com/29973601/114714519-1a474e00-9d2a-11eb-839b-29b65081f656.jpg" width="457">
 </p>
 
 - This rule applies to all elements of the 'Sheets' category in Revit, and tracks their **Sheet Number** parameter.
@@ -106,13 +106,13 @@ ISO 19650 is a recognised international standard for information management, wit
 - Finally, the code specified an optional 'Suitability Code', which is a set of hard-coded values which may or may not appear as part of the sheet number. We've used an **Option Set** here, with the 'Optional' checkbox checked, meaning the sheet number is valid regardless of whether these values appear or not. Note that since the standard is hyphen-separated, we've prefixed each option in this option set with a hyphen. This looks like: 
 
 <p align="center">  
-  <img src="https://user-images.githubusercontent.com/29973601/114705451-a9029d80-9d1f-11eb-8b38-a41f1a766cbf.png" width="535">
+  <img src="https://user-images.githubusercontent.com/29973601/114714514-19aeb780-9d2a-11eb-8cfa-cc0abb3194ca.jpg" width="518">
 </p>
   
 The code specification is now complete and our sheet numbers may now be tested against BS EN ISO 19650.
  
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/29973601/114705454-aa33ca80-9d1f-11eb-89ea-e7426a36f844.png" width="1154">
+  <img src="https://user-images.githubusercontent.com/29973601/114714518-1a474e00-9d2a-11eb-9ceb-789c09b50742.jpg" width="1154">
 </p>
 
 </details>
