@@ -28,6 +28,7 @@ This is a manual way of doing exactly what the .msi installer carries out automa
 * `%appdata%\Autodesk\ApplicationPlugins\`
 * `C:\ProgramData\Autodesk\Revit\Addins\` 
 
-## Thanks Advanced Installer
+&nbsp;
+## Acknowledgements
 
 A huge shoutout goes to the team at [Advanced Installer](https://www.advancedinstaller.com) for donating a license to this project! 🙌 
