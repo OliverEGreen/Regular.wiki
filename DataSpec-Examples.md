@@ -45,6 +45,10 @@ To execute the rule, simply select it and click the **Execute** button. The Rule
 Finally, to export this validation report for use in other software, click the **Export** button. This will create a **.csv** file with the report's contents.
 </details>
 
+&nbsp;
+[![Regular DataSpec Tutorial](http://img.youtube.com/vi/k4TmMsDEWgc/0.jpg)](http://www.youtube.com/watch?v=k4TmMsDEWgc "Regular DataSpec Tutorial")
+
+&nbsp;
 <details>
   <summary>Example 2: Sound Insulation (e.g. Rw 36 dB)</summary>  
   
@@ -117,7 +121,3 @@ The code specification is now complete and our sheet numbers may now be tested a
 
 Finally, to export this validation report for use in other software, click the **Export** button. This will create a **.csv** file with the report's contents.
 </details>
-
-# Video Tutorials
-
-[![Regular DataSpec Tutorial](http://img.youtube.com/vi/k4TmMsDEWgc/0.jpg)](http://www.youtube.com/watch?v=k4TmMsDEWgc "Regular DataSpec Tutorial")
