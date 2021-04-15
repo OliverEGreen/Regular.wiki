@@ -119,4 +119,5 @@ Finally, to export this validation report for use in other software, click the *
 </details>
 
 # Video Tutorials
-Coming soon, promise 😁
+
+[![Regular DataSpec Tutorial](http://img.youtube.com/vi/k4TmMsDEWgc/0.jpg)](http://www.youtube.com/watch?v=k4TmMsDEWgc "Regular DataSpec Tutorial")
