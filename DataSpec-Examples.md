@@ -1,10 +1,9 @@
 Learn how to use DataSpec by following our step-by-step examples.  
-*Click on an arrow to expand each example*
 
 # Basic Examples
 
 <details>
-  <summary>Example 1: Simple Door Codes (e.g. ID.101)</summary>  
+  <summary>Example 1: Simple Door Codes (click to expand instructions)</summary>  
   
   ### Simple Door Codes
 Let's walk through a basic example: creating a rule to ensure consistent door numbers. In Revit, this often means targeting the 'Mark' parameter for all elements of the 'Door' category. Our theoretical company states that all door codes must either begin with **'ID'** for internal doors, or **'ED'** for external doors. This is followed by a **full-stop**, and then **3 numbers**, for instance `'ID.001'` or `'ED.101'`.
@@ -50,7 +49,7 @@ Finally, to export this validation report for use in other software, click the *
 
 &nbsp;
 <details>
-  <summary>Example 2: Sound Insulation (e.g. Rw 36 dB)</summary>  
+  <summary>Example 2: Sound Insulation (click to expand instructions)</summary>  
   
   ### Sound Insulation
 According to UK construction codes (Approved Document E), certain dividing elements are required to demonstrate a minimum acoustic insulation value. This is commonly expressed as *Weighted Sound Reduction* using the format **'Rw 99 dB'**, where the numeric value signifies weighted decibel reduction. In this example, we will describe a rule to ensure our data meets this format.
@@ -87,7 +86,7 @@ Finally, to export this validation report for use in other software, click the *
 # Advanced Examples
 
 <details>
-  <summary>Example 3: BS EN 19650 Sheet Numbering (International BIM Standard)</summary>  
+  <summary>Example 3: BS EN 19650 Sheet Numbering (click to expand instructions)</summary>  
 
 ### BS EN ISO 19650 Sheet Numbering
 ISO 19650 is a recognised international standard for information management, with BS EN ISO 19650 being its national interpretation used within the UK. Among its many features, it contains guidance on a commonly-used drawing numbering standard, which we will try and recreate in this example. This guidance assumes you are now familiar with DataSpec, so will exclude some of the more obvious UI prompts.
